@@ -126,7 +126,7 @@ class GHCProduct extends Product
         $this->eavConfig = $config ?? ObjectManager::getInstance()->get(\Magento\Eav\Model\Config::class);
         $this->filterCustomAttribute = $filterCustomAttribute
             ?? ObjectManager::getInstance()->get(FilterProductCustomAttribute::class);
-        throw new Exception("BOBBY HUDGINS 1");
+        // throw new Exception("BOBBY HUDGINS 1");
     }
 
     /**
@@ -137,7 +137,7 @@ class GHCProduct extends Product
     protected function _construct()
     {
         $this->_init(\Magento\Catalog\Model\ResourceModel\Product::class);
-        throw new Exception("BOBBY HUDGINS 2");
+        // throw new Exception("BOBBY HUDGINS 2");
     }
 
     /**
@@ -147,7 +147,7 @@ class GHCProduct extends Product
      */
     public function getMediaGalleryImages()
     {
-        throw new Exception("BOBBY HUDGINS 3");
+        // throw new Exception("BOBBY HUDGINS 3");
         $directory = $this->_filesystem->getDirectoryRead(DirectoryList::MEDIA);
         if (!$this->hasData('media_gallery_images')) {
             $this->setData('media_gallery_images', $this->_collectionFactory->create());
