@@ -113,7 +113,7 @@ class GHCProduct extends Product
         $this->mediaGalleryEntryConverterPool = $mediaGalleryEntryConverterPool;
         $this->dataObjectHelper = $dataObjectHelper;
         $this->joinProcessor = $joinProcessor;
-        parent::__construct(
+        parent::parent::__construct(
             $context,
             $registry,
             $extensionFactory,
