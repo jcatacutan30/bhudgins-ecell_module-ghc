@@ -6,47 +6,7 @@ use Magento\Catalog\Model\Product as Product;
 
 class GHCProduct extends Product
 {
-    /**
-     * @param \Magento\Framework\Model\Context $context
-     * @param \Magento\Framework\Registry $registry
-     * @param \Magento\Framework\Api\ExtensionAttributesFactory $extensionFactory
-     * @param AttributeValueFactory $customAttributeFactory
-     * @param \Magento\Store\Model\StoreManagerInterface $storeManager
-     * @param \Magento\Catalog\Api\ProductAttributeRepositoryInterface $metadataService
-     * @param Product\Url $url
-     * @param Product\Link $productLink
-     * @param Product\Configuration\Item\OptionFactory $itemOptionFactory
-     * @param \Magento\CatalogInventory\Api\Data\StockItemInterfaceFactory $stockItemFactory
-     * @param Product\OptionFactory $catalogProductOptionFactory
-     * @param Product\Visibility $catalogProductVisibility
-     * @param Product\Attribute\Source\Status $catalogProductStatus
-     * @param Product\Media\Config $catalogProductMediaConfig
-     * @param Product\Type $catalogProductType
-     * @param \Magento\Framework\Module\Manager $moduleManager
-     * @param \Magento\Catalog\Helper\Product $catalogProduct
-     * @param ResourceModel\Product $resource
-     * @param ResourceModel\Product\Collection $resourceCollection
-     * @param \Magento\Framework\Data\CollectionFactory $collectionFactory
-     * @param \Magento\Framework\Filesystem $filesystem
-     * @param \Magento\Framework\Indexer\IndexerRegistry $indexerRegistry
-     * @param Indexer\Product\Flat\Processor $productFlatIndexerProcessor
-     * @param Indexer\Product\Price\Processor $productPriceIndexerProcessor
-     * @param Indexer\Product\Eav\Processor $productEavIndexerProcessor
-     * @param CategoryRepositoryInterface $categoryRepository
-     * @param Product\Image\CacheFactory $imageCacheFactory
-     * @param ProductLink\CollectionProvider $entityCollectionProvider
-     * @param Product\LinkTypeProvider $linkTypeProvider
-     * @param \Magento\Catalog\Api\Data\ProductLinkInterfaceFactory $productLinkFactory
-     * @param \Magento\Catalog\Api\Data\ProductLinkExtensionFactory $productLinkExtensionFactory
-     * @param EntryConverterPool $mediaGalleryEntryConverterPool
-     * @param \Magento\Framework\Api\DataObjectHelper $dataObjectHelper
-     * @param \Magento\Framework\Api\ExtensionAttribute\JoinProcessorInterface $joinProcessor
-     * @param array $data
-     * @param \Magento\Eav\Model\Config|null $config
-     * @param FilterProductCustomAttribute|null $filterCustomAttribute
-     * @SuppressWarnings(PHPMD.ExcessiveParameterList)
-     * @SuppressWarnings(PHPMD.UnusedFormalParameter)
-     */
+    /*
     public function __construct(
         \Magento\Framework\Model\Context $context,
         \Magento\Framework\Registry $registry,
@@ -127,15 +87,11 @@ class GHCProduct extends Product
         );
     }
 
-    /**
-     * Initialize resources
-     *
-     * @return void
-     */
     protected function _construct()
     {
         parent::_construct();
     }
+    */
 
     /**
      * Retrieve media gallery images
