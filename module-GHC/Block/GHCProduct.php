@@ -86,47 +86,45 @@ class GHCProduct extends Product
         \Magento\Eav\Model\Config $config = null,
         FilterProductCustomAttribute $filterCustomAttribute = null
     ) {
-        $this->metadataService = $metadataService;
-        $this->_itemOptionFactory = $itemOptionFactory;
-        $this->_stockItemFactory = $stockItemFactory;
-        $this->optionFactory = $catalogProductOptionFactory;
-        $this->_catalogProductVisibility = $catalogProductVisibility;
-        $this->_catalogProductStatus = $catalogProductStatus;
-        $this->_catalogProductMediaConfig = $catalogProductMediaConfig;
-        $this->_catalogProductType = $catalogProductType;
-        $this->moduleManager = $moduleManager;
-        $this->_catalogProduct = $catalogProduct;
-        $this->_collectionFactory = $collectionFactory;
-        $this->_urlModel = $url;
-        $this->_linkInstance = $productLink;
-        $this->_filesystem = $filesystem;
-        $this->indexerRegistry = $indexerRegistry;
-        $this->_productFlatIndexerProcessor = $productFlatIndexerProcessor;
-        $this->_productPriceIndexerProcessor = $productPriceIndexerProcessor;
-        $this->_productEavIndexerProcessor = $productEavIndexerProcessor;
-        $this->categoryRepository = $categoryRepository;
-        $this->imageCacheFactory = $imageCacheFactory;
-        $this->entityCollectionProvider = $entityCollectionProvider;
-        $this->linkTypeProvider = $linkTypeProvider;
-        $this->productLinkFactory = $productLinkFactory;
-        $this->productLinkExtensionFactory = $productLinkExtensionFactory;
-        $this->mediaGalleryEntryConverterPool = $mediaGalleryEntryConverterPool;
-        $this->dataObjectHelper = $dataObjectHelper;
-        $this->joinProcessor = $joinProcessor;
-        parent::parent::__construct(
+        parent::__construct(
             $context,
             $registry,
             $extensionFactory,
             $customAttributeFactory,
             $storeManager,
+            $metadataService,
+            $url,
+            $productLink,
+            $itemOptionFactory,
+            $stockItemFactory,
+            $catalogProductOptionFactory,
+            $catalogProductVisibility,
+            $catalogProductStatus,
+            $catalogProductMediaConfig,
+            $catalogProductType,
+            $moduleManager,
+            $catalogProduct,
             $resource,
             $resourceCollection,
-            $data
+            $collectionFactory,
+            $filesystem,
+            $indexerRegistry,
+            $productFlatIndexerProcessor,
+            $productPriceIndexerProcessor,
+            $productEavIndexerProcessor,
+            $categoryRepository,
+            $imageCacheFactory,
+            $entityCollectionProvider,
+            $linkTypeProvider,
+            $productLinkFactory,
+            $productLinkExtensionFactory,
+            $mediaGalleryEntryConverterPool,
+            $dataObjectHelper,
+            $joinProcessor,
+            $data,
+            $config,
+            $filterCustomAttribute
         );
-        $this->eavConfig = $config ?? ObjectManager::getInstance()->get(\Magento\Eav\Model\Config::class);
-        $this->filterCustomAttribute = $filterCustomAttribute
-            ?? ObjectManager::getInstance()->get(FilterProductCustomAttribute::class);
-        // throw new Exception("BOBBY HUDGINS 1");
     }
 
     /**
@@ -136,8 +134,7 @@ class GHCProduct extends Product
      */
     protected function _construct()
     {
-        $this->_init(\Magento\Catalog\Model\ResourceModel\Product::class);
-        // throw new Exception("BOBBY HUDGINS 2");
+        parent::_construct();
     }
 
     /**
