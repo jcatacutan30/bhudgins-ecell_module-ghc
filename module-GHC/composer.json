@@ -1,5 +1,5 @@
 {
-    "name": "Ecell/module-GHC",
+    "name": "Ecell/GHC",
     "description": "N/A",
     "config": {
         "sort-packages": true
