@@ -1,14 +1,9 @@
 <?xml version="1.0"?>
-<!--
-/**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
- */
--->
-<page layout="1column" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
     <body>
-        <block class="Ecell\GHC\Block\GHC" name="bobby.hudgins"
-            before="product.info.media.image" template="Ecell_GHC::ghc/test.phtml">
+        <block class="Magento\Framework\View\Element\Template" name="bobby.hudgins"
+            after="product.info.media.image" template="Ecell_GHC::ghc/test.phtml">
         </block>
     </body>
 </page>

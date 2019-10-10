@@ -2,6 +2,6 @@
 
 namespace Ecell\GHC\Block;
 
-class GHC extends \Magento\Framework\View\Element\Template {
+class GHC extends Magento\Framework\View\Element\Template {
 
 }
