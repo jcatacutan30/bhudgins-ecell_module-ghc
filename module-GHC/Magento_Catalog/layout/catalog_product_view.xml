@@ -4,7 +4,7 @@
     <body>
         <referenceContainer name="content">
             <block class="Magento\Framework\View\Element\Template" name="bobby.hudgins"
-                before="-" template="Ecell_GHC::ghc/test.phtml">
+                before="-" template="Magento_Catalog::ghc/test.phtml">
             </block>
         </referenceContainer>
     </body>
