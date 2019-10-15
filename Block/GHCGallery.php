@@ -1,9 +1,7 @@
 <?php
 namespace Ecell\GHC\Block;
 
-use \Magento\Framework\View\Element\Template;
-
-class GHCGallery extends Template
+class GHCGallery extends \Magento\Framework\View\Element\Template
 {
     public function __construct(
         \Magento\Framework\View\Element\Template\Context $context
