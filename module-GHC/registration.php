@@ -5,4 +5,4 @@
  */
 
 use \Magento\Framework\Component\ComponentRegistrar;
-ComponentRegistrar::register(ComponentRegistrar::MODULE, 'Ecell_GHC', __DIR__);
+ComponentRegistrar::register(ComponentRegistrar::MODULE, 'Ecell\GHC', __DIR__);
