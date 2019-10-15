@@ -4,7 +4,8 @@
  * See COPYING.txt for license details.
  */
 
-ComponentRegistrar::register(
+\Magento\Framework\Component\ComponentRegistrar::register(
 	\Magento\Framework\Component\ComponentRegistrar::MODULE,
     'Ecell_GHC',
-     __DIR__);
+     __DIR__
+);
