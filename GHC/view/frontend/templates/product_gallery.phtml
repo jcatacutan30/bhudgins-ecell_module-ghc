@@ -1,6 +1,10 @@
 <?php $_width = $block->getImageWidth(); ?>
+
+
 <div class="product-image-popup" style="width:<?= /* @noEscape */ $_width ?>px;">
     <div class="buttons-set"><a href="#" class="button" role="close-window"><span><?= $block->escapeHtml(__('Close Window')) ?></span></a></div>
+
+    <!-- NEXT | PREVIOUS -->
     <?php if ($block->getPreviousImageUrl() || $block->getNextImageUrl()) :?>
         <div class="nav">
             <?php if ($_prevUrl = $block->getPreviousImageUrl()) :?>
@@ -11,12 +15,18 @@
             <?php endif; ?>
         </div>
     <?php endif; ?>
-    <?php if ($_imageTitle = $block->escapeHtml($block->getCurrentImage()->getLabel())) :?>
+    <!-- NEXT | PREVIOUS -->
+
+    <?php
+    $current_image = $block->getCurrentImage();
+    if ($current_image != null && $_imageTitle = $block->escapeHtml($current_image->getLabel())) :?>
         <h1 class="image-label"><?= /* @noEscape */ $_imageTitle ?></h1>
     <?php endif; ?>
+
     <?php
     $imageUrl = $block->getImageUrl();
     ?>
+    
     <img src="<?= $block->escapeUrl($imageUrl) ?>"
         <?php if ($_width) :?>
             width="<?= /* @noEscape */ $_width ?>"
