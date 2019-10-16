@@ -1,13 +1,28 @@
 <?php
 namespace Ecell\GHC\Block;
 
-class GHCGallery extends \Magento\Catalog\Block\Product\View\AbstractView
+use \Magento\Catalog\Block\Product\Context;
+use \Magento\Catalog\Model\Product\Gallery\ImagesConfigFactoryInterface;
+use \Magento\Catalog\Model\Product\Image\UrlBuilder;
+use \Magento\Framework\Json\EncoderInterface;
+use \Magento\Framework\Stdlib\ArrayUtils;
+
+class GHCGallery extends \Magento\Catalog\Block\Product\View\Gallery
 {
     public function __construct(
-        \Magento\Framework\View\Element\Template\Context $context
+        Context $context,
+        ArrayUtils $arrayUtils,
+        EncoderInterface $jsonEncoder,
+        array $data = [],
+        ImagesConfigFactoryInterface $imagesConfigFactory = null,
+        array $galleryImagesConfig = [],
+        UrlBuilder $urlBuilder = null
     )
 	{
-		parent::__construct($context);
+		parent::__construct(
+            $context,  $arrayUtils, $jsonEncoder, $data,
+            $imagesConfigFactory, $galleryImagesConfig, $urlBuilder
+        );
 	}
 
 	public function getMessage()
