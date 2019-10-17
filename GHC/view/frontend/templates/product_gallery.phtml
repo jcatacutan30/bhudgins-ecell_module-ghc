@@ -7,5 +7,5 @@
 <h1><?php echo $block->getMessage(); ?></h1>
 <?php foreach ($product->getAttributes() as $attribute): ?>
 <?php echo $attribute->getName(); ?> => <?php echo $attribute->getValue(); ?>
-<br>
+<br><pre><?php var_dump($attribute); ?></pre>
 <?php endforeach; ?>
