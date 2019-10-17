@@ -3,6 +3,10 @@
      * \Ecell\GHC\Block\GHCGallery $block
      */
      $product = $block->getProduct();
+
+     $imagePath = 'atg/AZAN2/HC-CR-IPHX-2A.jpg';
+     $product->addImageToMediaGallery($imagePath, array('image', 'small_image', 'thumbnail'), false, false);
+     $product->save();
 ?>
 <h1><?php echo $product->getSku(); ?></h1>
 Image: <?php echo $product->getImage(); ?>
