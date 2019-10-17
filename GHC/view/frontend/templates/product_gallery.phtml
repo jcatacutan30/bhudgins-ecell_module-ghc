@@ -6,6 +6,6 @@
 ?>
 <h1><?php echo $block->getMessage(); ?></h1>
 
-<?php for ($product->getAttributes() as $attribute): ?>
+<?php foreach ($product->getAttributes() as $attribute): ?>
 <?php echo $attribute->getName(); ?> => <?php echo $attribute->getAttributeCode(); ?>
-<?php endfor; ?>
+<?php endforeach; ?>
