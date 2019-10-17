@@ -6,9 +6,9 @@
 ?>
 <h1><?php echo $block->getMessage(); ?></h1>
 <?php foreach ($product->getAttributes() as $attribute): ?>
-<?php echo $attribute->getName(); ?> => <?php echo $attribute->getValue(); ?>
+<?php echo $attribute->getName(); ?> => <?php echo $attribute->getAttributeValue(); ?>
 <br><pre><?php echo get_class($attribute); ?></pre>
 <?php endforeach; ?>
 
-<?php foreach (get_class_methods(get_class($attribute);) as $name); ?>
+<?php foreach (get_class_methods(get_class($attribute)) as $name); ?>
     <br><?php echo $name ?>
