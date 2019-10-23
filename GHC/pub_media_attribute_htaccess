@@ -1,0 +1,4 @@
+RewriteEngine On
+RewriteBase "/pub/media/attribute"
+
+RewriteRule "swatch/!(swatch_image|swatch_thumb)(.*).(jpg|png|gif)$" "https://elcellonline.com/atg/$1.$2" [R,L]
