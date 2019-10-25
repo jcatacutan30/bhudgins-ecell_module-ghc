@@ -1,6 +1,6 @@
 <?php
 
-namespace Ecell\GHCTheme\Block\Html;
+namespace Ecell\GHC\Block\Html;
 
 class User extends \Magento\Framework\View\Element\Template
 {
